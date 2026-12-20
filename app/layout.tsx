@@ -1,10 +1,10 @@
 import { Analytics } from '@vercel/analytics/next'
 import type { Metadata, Viewport } from 'next'
-import { Baloo_2, Plus_Jakarta_Sans } from 'next/font/google'
+import { Baloo_Paaji_2, Plus_Jakarta_Sans } from 'next/font/google'
 import './globals.css'
 
-const baloo = Baloo_2({
-  subsets: ['latin'],
+const baloo = Baloo_Paaji_2({
+  subsets: ['latin', 'gurmukhi'],
   weight: ['600', '700', '800'],
   variable: '--font-baloo',
 })

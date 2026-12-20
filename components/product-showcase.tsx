@@ -116,10 +116,10 @@ export function ProductShowcase() {
             const off = Math.round(((p.mrp - p.price) / p.mrp) * 100)
             return (
               <li key={p.name}>
-                <article className="flex h-full flex-col overflow-hidden rounded-3xl border bg-card shadow-sm transition-shadow hover:shadow-xl hover:shadow-primary/10">
-                  <div className="relative aspect-[4/3] bg-muted">
+                <article className="depth-3d flex h-full flex-col overflow-hidden rounded-3xl border-2 border-border bg-card">
+                  <div className="gloss relative aspect-[4/3] bg-muted">
                     <Image src={p.image} alt={p.alt} fill sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" className="object-cover" />
-                    <span className="absolute left-3 top-3 rounded-full bg-accent px-3 py-1 text-xs font-extrabold text-accent-foreground shadow">
+                    <span className="badge-gold absolute left-3 top-3 z-10 rounded-full bg-gold px-3 py-1 font-heading text-sm font-extrabold text-gold-foreground">
                       UP TO 50% OFF
                     </span>
                   </div>
@@ -138,7 +138,7 @@ export function ProductShowcase() {
                         {off}% OFF
                       </span>
                     </div>
-                    <p className="inline-flex w-fit items-center gap-1.5 rounded-full bg-secondary px-3 py-1 text-xs font-bold text-secondary-foreground">
+                    <p className="inline-flex w-fit items-center gap-1.5 rounded-full bg-secondary px-3 py-1 font-heading text-sm font-bold text-secondary-foreground">
                       <Truck className="size-3.5" aria-hidden="true" />
                       Chamkaur Sahib Same-Day Delivery
                     </p>
@@ -146,7 +146,7 @@ export function ProductShowcase() {
                       href={whatsappLink(`Sat Sri Akal! Mainu "${p.name}" chahida hai (${formatRupees(p.price)}). Delivery: Chamkaur Sahib.`)}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="mt-auto inline-flex items-center justify-center gap-2 rounded-full bg-primary px-5 py-3 font-bold text-primary-foreground transition-colors hover:bg-accent"
+                      className="btn-3d mt-auto inline-flex items-center justify-center gap-2 rounded-full bg-primary px-5 py-3 font-heading text-lg font-bold text-primary-foreground transition-colors hover:bg-accent"
                     >
                       <MessageCircle className="size-4" aria-hidden="true" />
                       Order Karo

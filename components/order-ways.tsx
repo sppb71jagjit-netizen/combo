@@ -6,7 +6,7 @@ export function OrderWays() {
     <section aria-labelledby="order-ways-title" className="mx-auto max-w-6xl px-4 py-14 md:py-20">
       <div className="flex flex-col gap-8 rounded-3xl bg-primary p-5 text-primary-foreground shadow-xl shadow-primary/20 sm:p-8 md:p-10">
         <div className="flex flex-col gap-3">
-          <p className="w-fit rounded-full bg-gold px-3 py-1 text-xs font-extrabold uppercase tracking-wide text-gold-foreground">
+          <p className="badge-gold w-fit rounded-full bg-gold px-3 py-1 font-heading text-sm font-extrabold uppercase tracking-wide text-gold-foreground">
             Do Tarike — Ik Vaada
           </p>
           <h2 id="order-ways-title" className="font-heading text-2xl font-extrabold leading-snug text-balance sm:text-3xl">
@@ -16,7 +16,7 @@ export function OrderWays() {
         </div>
 
         <div className="grid gap-4 md:grid-cols-2">
-          <article className="flex flex-col gap-3 rounded-2xl bg-background p-5 text-foreground">
+          <article className="depth-3d gloss flex flex-col gap-3 rounded-2xl bg-background p-5 text-foreground">
             <div className="flex items-center gap-3">
               <span className="flex size-12 items-center justify-center rounded-xl bg-primary text-primary-foreground">
                 <Globe className="size-6" aria-hidden="true" />
@@ -31,7 +31,7 @@ export function OrderWays() {
               Samaan Dekho <ArrowRight className="size-4" aria-hidden="true" />
             </a>
           </article>
-          <article className="flex flex-col gap-3 rounded-2xl bg-accent p-5 text-accent-foreground">
+          <article className="depth-3d-accent gloss flex flex-col gap-3 rounded-2xl bg-accent p-5 text-accent-foreground">
             <div className="flex items-center gap-3">
               <span className="flex size-12 items-center justify-center rounded-xl bg-background text-accent">
                 <PhoneCall className="size-6" aria-hidden="true" />

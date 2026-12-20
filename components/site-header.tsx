@@ -11,7 +11,7 @@ const links = [
 export function SiteHeader() {
   return (
     <>
-      <div className="bg-gold px-4 py-2 text-center text-xs font-bold text-gold-foreground sm:text-sm">
+      <div className="bg-gold px-4 py-2 text-center font-heading text-sm font-bold text-gold-foreground sm:text-base">
         <span className="inline-flex items-center gap-1 text-pretty">
           <Zap className="size-4 shrink-0 fill-accent text-accent" aria-hidden="true" />
           Launch Offer: Pehle order te UP TO 50% OFF — Chamkaur Sahib vich Same Day Delivery!
@@ -37,13 +37,13 @@ export function SiteHeader() {
             href={whatsappLink('Sat Sri Akal! Main COMBO APP to order karna / join karna chahunda haan.')}
             target="_blank"
             rel="noopener noreferrer"
-            className="shrink-0 rounded-full bg-accent px-4 py-2 text-sm font-bold text-accent-foreground shadow-md shadow-accent/30 transition-transform hover:-translate-y-0.5"
+            className="btn-3d shrink-0 rounded-full bg-accent px-4 py-2 font-heading text-base font-bold text-accent-foreground"
           >
             Order / Join Now
           </a>
         </div>
         <nav aria-label="Quick links" className="border-t md:hidden">
-          <ul className="mx-auto flex max-w-6xl items-center justify-between px-4 py-2 text-xs font-semibold">
+          <ul className="mx-auto flex max-w-6xl items-center justify-between px-4 py-2 font-heading text-sm font-bold">
             {links.map((l) => (
               <li key={l.href}>
                 <a href={l.href} className="text-primary hover:text-accent">

@@ -17,13 +17,13 @@ export function ComboLogo({ className, light = false }: { className?: string; li
   return (
     <span className={cn('flex items-center gap-2', className)}>
       <ComboMark />
-      <span className="flex flex-col leading-none">
-        <span className={cn('font-heading text-xl font-extrabold tracking-tight', light ? 'text-primary-foreground' : 'text-primary')}>
-          COMBO <span className="text-accent">APP</span>
-        </span>
-        <span className={cn('text-[11px] font-medium', light ? 'text-primary-foreground/70' : 'text-muted-foreground')}>
-          by ComboKart
-        </span>
+      <span
+        className={cn(
+          'whitespace-nowrap font-heading text-xl font-extrabold leading-none tracking-tight sm:text-2xl',
+          light ? 'text-primary-foreground' : 'text-primary',
+        )}
+      >
+        COMBO <span className="text-accent">APP</span>
       </span>
     </span>
   )
