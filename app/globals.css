@@ -5,8 +5,8 @@
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
-  --font-sans: var(--font-jakarta), 'Plus Jakarta Sans', system-ui, sans-serif;
-  --font-heading: var(--font-baloo), 'Baloo Paaji 2', system-ui, sans-serif;
+  --font-sans: var(--font-baloo), 'Baloo Paaji 2', var(--font-noto-gurmukhi), 'Noto Sans Gurmukhi', system-ui, sans-serif;
+  --font-heading: var(--font-baloo), 'Baloo Paaji 2', var(--font-noto-gurmukhi), 'Noto Sans Gurmukhi', system-ui, sans-serif;
   --color-gold: var(--gold);
   --color-gold-foreground: var(--gold-foreground);
   --color-ring: var(--ring);

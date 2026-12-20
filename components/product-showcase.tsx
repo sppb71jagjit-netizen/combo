@@ -18,63 +18,63 @@ type Product = {
 
 const PRODUCTS: Product[] = [
   {
-    name: 'Kirana Monthly Combo',
+    name: 'ਕਿਰਾਨਾ ਮਹੀਨਾਵਾਰ ਕੰਬੋ',
     category: 'kirana',
     image: '/images/kirana.png',
-    alt: 'Atta bag, mustard oil, spices and snack packets',
-    contents: 'Atta 10kg, Sarson tel 1L, Masale, Namkeen',
+    alt: 'ਆਟੇ ਦੀ ਬੋਰੀ, ਸਰ੍ਹੋਂ ਦਾ ਤੇਲ, ਮਸਾਲੇ ਤੇ ਨਮਕੀਨ ਦੇ ਪੈਕਟ',
+    contents: 'ਆਟਾ 10 ਕਿਲੋ, ਸਰ੍ਹੋਂ ਤੇਲ 1 ਲੀਟਰ, ਮਸਾਲੇ, ਨਮਕੀਨ',
     mrp: 2499,
     price: 1599,
   },
   {
-    name: 'Manihari Beauty Kit',
+    name: 'ਮਨਿਹਾਰੀ ਬਿਊਟੀ ਕਿੱਟ',
     category: 'manihari',
     image: '/images/manihari.png',
-    alt: 'Lipsticks, glass bangles, nail polish and hair clips',
-    contents: 'Lipstick, Choodiyan set, Nail paint, Clips',
+    alt: 'ਲਿਪਸਟਿਕ, ਕੱਚ ਦੀਆਂ ਚੂੜੀਆਂ, ਨੇਲ ਪਾਲਿਸ਼ ਤੇ ਵਾਲਾਂ ਦੀਆਂ ਕਲਿੱਪਾਂ',
+    contents: 'ਲਿਪਸਟਿਕ, ਚੂੜੀਆਂ ਦਾ ਸੈੱਟ, ਨੇਲ ਪੇਂਟ, ਕਲਿੱਪਾਂ',
     mrp: 999,
     price: 499,
   },
   {
-    name: 'Fashion Style Pack',
+    name: 'ਫ਼ੈਸ਼ਨ ਸਟਾਈਲ ਪੈਕ',
     category: 'fashion',
     image: '/images/fashion.png',
-    alt: 'Folded kurta, t-shirts and jeans with sunglasses and perfume',
-    contents: 'Kurta / T-shirt, Jeans, Sunglasses, Perfume',
+    alt: 'ਤਹਿ ਕੀਤੇ ਕੁੜਤੇ, ਟੀ-ਸ਼ਰਟਾਂ ਤੇ ਜੀਨਜ਼, ਨਾਲ ਐਨਕਾਂ ਤੇ ਪਰਫ਼ਿਊਮ',
+    contents: 'ਕੁੜਤਾ / ਟੀ-ਸ਼ਰਟ, ਜੀਨਜ਼, ਧੁੱਪ ਦੀਆਂ ਐਨਕਾਂ, ਪਰਫ਼ਿਊਮ',
     mrp: 2999,
     price: 1599,
   },
   {
-    name: 'Sports Sneakers',
+    name: 'ਸਪੋਰਟਸ ਬੂਟ',
     category: 'shoes',
     image: '/images/shoes.png',
-    alt: 'White, blue and orange sneakers with a sandal',
-    contents: 'Sneakers + Free Chappal, sizes 6–11',
+    alt: 'ਚਿੱਟੇ, ਨੀਲੇ ਤੇ ਸੰਤਰੀ ਬੂਟ ਨਾਲ ਇੱਕ ਸੈਂਡਲ',
+    contents: 'ਬੂਟ + ਮੁਫ਼ਤ ਚੱਪਲ, ਸਾਈਜ਼ 6–11',
     mrp: 1799,
     price: 899,
   },
   {
-    name: 'Patang + Firki Pack',
+    name: 'ਪਤੰਗ + ਫਿਰਕੀ ਪੈਕ',
     category: 'kites',
     image: '/images/kites.png',
-    alt: 'Colourful paper kites, a string spool and a pinwheel',
-    contents: '10 Patang, Dor charkhi, 2 Firki',
+    alt: 'ਰੰਗ-ਬਿਰੰਗੀਆਂ ਪਤੰਗਾਂ, ਡੋਰ ਦੀ ਚਰਖੜੀ ਤੇ ਫਿਰਕੀ',
+    contents: '10 ਪਤੰਗਾਂ, ਡੋਰ ਚਰਖੜੀ, 2 ਫਿਰਕੀਆਂ',
     mrp: 699,
     price: 399,
   },
   {
-    name: 'Ghar Mega Combo',
+    name: 'ਘਰ ਮੈਗਾ ਕੰਬੋ',
     category: 'combos',
     image: '/images/mega-combo.png',
-    alt: 'Gift box overflowing with groceries, a shirt, sneakers and a kite',
-    contents: 'Kirana + Kapde + Shoes + Manihari',
+    alt: 'ਕਿਰਾਨੇ, ਕਮੀਜ਼, ਬੂਟਾਂ ਤੇ ਪਤੰਗ ਨਾਲ ਭਰਿਆ ਤੋਹਫ਼ਾ ਡੱਬਾ',
+    contents: 'ਕਿਰਾਨਾ + ਕੱਪੜੇ + ਜੁੱਤੀਆਂ + ਮਨਿਹਾਰੀ',
     mrp: 4999,
     price: 2499,
   },
 ]
 
 const TABS: { id: CategoryId | 'all'; label: string }[] = [
-  { id: 'all', label: 'All' },
+  { id: 'all', label: 'ਸਾਰੇ' },
   ...CATEGORIES.map((c) => ({ id: c.id, label: c.label })),
 ]
 
@@ -87,12 +87,12 @@ export function ProductShowcase() {
       <div className="mx-auto flex max-w-6xl flex-col gap-8 px-4">
         <div className="flex flex-col gap-2 text-center">
           <h2 id="samaan-title" className="font-heading text-2xl font-extrabold text-primary text-balance sm:text-4xl">
-            Samaan Dekho — Category & Combo Offers
+            ਸਮਾਨ ਦੇਖੋ — ਸ਼੍ਰੇਣੀਆਂ ਤੇ ਕੰਬੋ ਆਫ਼ਰ
           </h2>
-          <p className="text-muted-foreground text-pretty">Sab kuch MRP to kaafi ghat, Chamkaur Sahib vich same day.</p>
+          <p className="text-muted-foreground text-pretty">ਸਭ ਕੁਝ ਐਮ.ਆਰ.ਪੀ. ਤੋਂ ਕਾਫ਼ੀ ਘੱਟ, ਚਮਕੌਰ ਸਾਹਿਬ ਵਿੱਚ ਸੇਮ ਡੇ।</p>
         </div>
 
-        <div role="group" aria-label="Category filter" className="flex flex-wrap justify-center gap-2">
+        <div role="group" aria-label="ਸ਼੍ਰੇਣੀ ਚੁਣੋ" className="flex flex-wrap justify-center gap-2">
           {TABS.map((t) => (
             <button
               key={t.id}
@@ -100,7 +100,7 @@ export function ProductShowcase() {
               onClick={() => setActive(t.id)}
               aria-pressed={active === t.id}
               className={cn(
-                'rounded-full border-2 px-4 py-2 text-sm font-bold transition-colors',
+                'rounded-full border-2 px-4 py-2 font-heading text-base font-bold transition-colors',
                 active === t.id
                   ? 'border-primary bg-primary text-primary-foreground'
                   : 'border-border bg-background text-foreground hover:border-primary/50',
@@ -120,7 +120,7 @@ export function ProductShowcase() {
                   <div className="gloss relative aspect-[4/3] bg-muted">
                     <Image src={p.image} alt={p.alt} fill sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" className="object-cover" />
                     <span className="badge-gold absolute left-3 top-3 z-10 rounded-full bg-gold px-3 py-1 font-heading text-sm font-extrabold text-gold-foreground">
-                      UP TO 50% OFF
+                      50% ਤੱਕ ਛੋਟ
                     </span>
                   </div>
                   <div className="flex flex-1 flex-col gap-3 p-5">
@@ -131,25 +131,25 @@ export function ProductShowcase() {
                     <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
                       <span className="font-heading text-2xl font-extrabold text-primary">{formatRupees(p.price)}</span>
                       <span className="text-sm text-muted-foreground line-through">
-                        <span className="sr-only">MRP </span>
+                        <span className="sr-only">ਐਮ.ਆਰ.ਪੀ. </span>
                         {formatRupees(p.mrp)}
                       </span>
-                      <span className="rounded-md bg-gold px-2 py-0.5 text-xs font-extrabold text-gold-foreground">
-                        {off}% OFF
+                      <span className="rounded-md bg-gold px-2 py-0.5 font-heading text-sm font-extrabold text-gold-foreground">
+                        {off}% ਛੋਟ
                       </span>
                     </div>
                     <p className="inline-flex w-fit items-center gap-1.5 rounded-full bg-secondary px-3 py-1 font-heading text-sm font-bold text-secondary-foreground">
                       <Truck className="size-3.5" aria-hidden="true" />
-                      Chamkaur Sahib Same-Day Delivery
+                      ਚਮਕੌਰ ਸਾਹਿਬ ਸੇਮ ਡੇ ਡਿਲੀਵਰੀ
                     </p>
                     <a
-                      href={whatsappLink(`Sat Sri Akal! Mainu "${p.name}" chahida hai (${formatRupees(p.price)}). Delivery: Chamkaur Sahib.`)}
+                      href={whatsappLink(`ਸਤ ਸ੍ਰੀ ਅਕਾਲ! ਮੈਨੂੰ "${p.name}" ਚਾਹੀਦਾ ਹੈ (${formatRupees(p.price)})। ਡਿਲੀਵਰੀ: ਚਮਕੌਰ ਸਾਹਿਬ।`)}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="btn-3d mt-auto inline-flex items-center justify-center gap-2 rounded-full bg-primary px-5 py-3 font-heading text-lg font-bold text-primary-foreground transition-colors hover:bg-accent"
                     >
                       <MessageCircle className="size-4" aria-hidden="true" />
-                      Order Karo
+                      ਆਰਡਰ ਕਰੋ
                     </a>
                   </div>
                 </article>

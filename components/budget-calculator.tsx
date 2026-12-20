@@ -36,12 +36,12 @@ export function BudgetCalculator() {
     e.preventDefault()
     const amount = Number(budget)
     if (selected.length === 0) {
-      setError('Ghat to ghat ik category chuno.')
+      setError('ਘੱਟੋ-ਘੱਟ ਇੱਕ ਸ਼੍ਰੇਣੀ ਚੁਣੋ।')
       setOffer(null)
       return
     }
     if (!Number.isFinite(amount) || amount < MIN_BUDGET || amount > MAX_BUDGET) {
-      setError(`Budget ${formatRupees(MIN_BUDGET)} to ${formatRupees(MAX_BUDGET)} vich likho.`)
+      setError(`ਬਜਟ ${formatRupees(MIN_BUDGET)} ਤੋਂ ${formatRupees(MAX_BUDGET)} ਵਿਚਕਾਰ ਲਿਖੋ।`)
       setOffer(null)
       return
     }
@@ -50,25 +50,25 @@ export function BudgetCalculator() {
   }
 
   const message = offer
-    ? `Sat Sri Akal COMBO APP! Mera budget ${formatRupees(offer.budget)} hai.\nItems: ${offer.items.join(', ')}\nEstimated offer: ${Math.round(offer.rate * 100)}% OFF (${formatRupees(offer.worth)} da samaan, bachat ${formatRupees(offer.savings)}).\nKirpa karke best combo bhejo. Delivery: Chamkaur Sahib.`
+    ? `ਸਤ ਸ੍ਰੀ ਅਕਾਲ COMBO APP! ਮੇਰਾ ਬਜਟ ${formatRupees(offer.budget)} ਹੈ।\nਸਮਾਨ: ${offer.items.join(', ')}\nਅੰਦਾਜ਼ਨ ਆਫ਼ਰ: ${Math.round(offer.rate * 100)}% ਛੋਟ (${formatRupees(offer.worth)} ਦਾ ਸਮਾਨ, ਬਚਤ ${formatRupees(offer.savings)})।\nਕਿਰਪਾ ਕਰਕੇ ਵਧੀਆ ਕੰਬੋ ਭੇਜੋ। ਡਿਲੀਵਰੀ: ਚਮਕੌਰ ਸਾਹਿਬ।`
     : ''
 
   return (
     <section id="budget" aria-labelledby="budget-title" className="scroll-mt-28 bg-secondary py-14 md:py-20">
       <div className="mx-auto flex max-w-6xl flex-col gap-8 px-4">
         <div className="flex flex-col gap-3 text-center">
-          <p className="mx-auto w-fit rounded-full bg-gold px-3 py-1 text-xs font-extrabold uppercase tracking-wide text-gold-foreground">
-            Apna Budget Likho & Discount Pao
+          <p className="badge-gold mx-auto w-fit rounded-full bg-gold px-3 py-1 font-heading text-sm font-extrabold text-gold-foreground">
+            ਆਪਣਾ ਬਜਟ ਲਿਖੋ ਤੇ ਛੋਟ ਪਾਓ
           </p>
-          <h2 id="budget-title" className="font-heading text-2xl font-extrabold text-primary text-balance sm:text-4xl">
-            Tusi apne budget de hisab nal paise likh k satho discount le skde ho!
+          <h2 id="budget-title" className="font-heading text-2xl font-extrabold leading-snug text-primary text-balance sm:text-4xl">
+            ਤੁਸੀਂ ਆਪਣੇ ਬਜਟ ਦੇ ਹਿਸਾਬ ਨਾਲ ਪੈਸੇ ਲਿਖ ਕੇ ਸਾਡੇ ਤੋਂ ਛੋਟ ਲੈ ਸਕਦੇ ਹੋ!
           </h2>
         </div>
 
         <div className="grid gap-6 lg:grid-cols-5">
           <form onSubmit={handleSubmit} className="flex flex-col gap-6 rounded-3xl border bg-card p-5 shadow-sm sm:p-7 lg:col-span-3" noValidate>
             <fieldset className="flex flex-col gap-3">
-              <legend className="mb-3 font-heading text-lg font-bold text-foreground">1. Ki ki chahida? (Items chuno)</legend>
+              <legend className="mb-3 font-heading text-lg font-bold text-foreground">1. ਕੀ-ਕੀ ਚਾਹੀਦਾ? (ਸਮਾਨ ਚੁਣੋ)</legend>
               <div className="grid grid-cols-2 gap-2 sm:grid-cols-3">
                 {CATEGORIES.map((c) => {
                   const active = selected.includes(c.id)
@@ -79,7 +79,7 @@ export function BudgetCalculator() {
                       onClick={() => toggle(c.id)}
                       aria-pressed={active}
                       className={cn(
-                        'flex items-center justify-between gap-2 rounded-xl border-2 px-3 py-3 text-left text-sm font-bold transition-colors',
+                        'flex items-center justify-between gap-2 rounded-xl border-2 px-3 py-3 text-left font-heading text-base font-bold transition-colors',
                         active
                           ? 'border-primary bg-primary text-primary-foreground'
                           : 'border-border bg-background text-foreground hover:border-primary/50',
@@ -102,7 +102,7 @@ export function BudgetCalculator() {
 
             <div className="flex flex-col gap-3">
               <label htmlFor="budget-input" className="font-heading text-lg font-bold text-foreground">
-                2. Tuhada budget (₹)
+                2. ਤੁਹਾਡਾ ਬਜਟ (₹)
               </label>
               <div className="flex items-center gap-2 rounded-xl border-2 border-input bg-background px-3 focus-within:border-accent">
                 <span className="text-xl font-bold text-muted-foreground" aria-hidden="true">₹</span>
@@ -152,10 +152,10 @@ export function BudgetCalculator() {
 
             <button
               type="submit"
-              className="inline-flex items-center justify-center gap-2 rounded-full bg-accent px-6 py-4 text-lg font-extrabold text-accent-foreground shadow-lg shadow-accent/30 transition-transform hover:-translate-y-0.5"
+              className="btn-3d inline-flex items-center justify-center gap-2 rounded-full bg-accent px-6 py-4 font-heading text-lg font-extrabold text-accent-foreground"
             >
               <BadgePercent className="size-5" aria-hidden="true" />
-              Best Discount Offer Pao
+              ਸਭ ਤੋਂ ਵਧੀਆ ਛੋਟ ਪਾਓ
             </button>
           </form>
 
@@ -165,47 +165,47 @@ export function BudgetCalculator() {
           >
             {offer ? (
               <>
-                <p className="text-sm font-semibold text-primary-foreground/80">Tuhada estimated offer</p>
+                <p className="text-sm font-semibold text-primary-foreground/80">ਤੁਹਾਡਾ ਅੰਦਾਜ਼ਨ ਆਫ਼ਰ</p>
                 <div className="flex items-end gap-2">
                   <span className="font-heading text-6xl font-extrabold leading-none text-gold">
                     {Math.round(offer.rate * 100)}%
                   </span>
-                  <span className="pb-1 text-lg font-bold">OFF</span>
+                  <span className="pb-1 font-heading text-xl font-bold">ਛੋਟ</span>
                 </div>
                 <dl className="flex flex-col gap-2 rounded-2xl bg-background/10 p-4 text-sm">
                   <div className="flex justify-between gap-2">
-                    <dt>Tusi doge</dt>
+                    <dt>ਤੁਸੀਂ ਦਿਓਗੇ</dt>
                     <dd className="font-bold">{formatRupees(offer.budget)}</dd>
                   </div>
                   <div className="flex justify-between gap-2">
-                    <dt>Samaan di value (MRP)</dt>
+                    <dt>ਸਮਾਨ ਦੀ ਕੀਮਤ (ਐਮ.ਆਰ.ਪੀ.)</dt>
                     <dd className="font-bold">{formatRupees(offer.worth)}</dd>
                   </div>
                   <div className="flex justify-between gap-2 border-t border-primary-foreground/20 pt-2 text-base">
-                    <dt className="font-bold">Tuhadi bachat</dt>
+                    <dt className="font-bold">ਤੁਹਾਡੀ ਬਚਤ</dt>
                     <dd className="font-extrabold text-gold">{formatRupees(offer.savings)}</dd>
                   </div>
                 </dl>
-                <p className="text-sm leading-relaxed text-primary-foreground/80">Items: {offer.items.join(', ')}</p>
+                <p className="text-sm leading-relaxed text-primary-foreground/80">ਸਮਾਨ: {offer.items.join(', ')}</p>
                 <a
                   href={whatsappLink(message)}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="mt-auto inline-flex items-center justify-center gap-2 rounded-full bg-gold px-5 py-3.5 font-extrabold text-gold-foreground transition-transform hover:-translate-y-0.5"
+                  className="btn-3d mt-auto inline-flex items-center justify-center gap-2 rounded-full bg-gold px-5 py-3.5 font-heading text-lg font-extrabold text-gold-foreground"
                 >
                   <MessageCircle className="size-5" aria-hidden="true" />
-                  WhatsApp Te Offer Mango
+                  {"WhatsApp 'ਤੇ ਆਫ਼ਰ ਮੰਗੋ"}
                 </a>
-                <p className="text-xs text-primary-foreground/60">
-                  Eh estimated preview hai. Final price WhatsApp te confirm hovegi.
+                <p className="text-xs text-primary-foreground/70">
+                  {"ਇਹ ਅੰਦਾਜ਼ਨ ਕੀਮਤ ਹੈ। ਪੱਕੀ ਕੀਮਤ WhatsApp 'ਤੇ ਦੱਸੀ ਜਾਵੇਗੀ।"}
                 </p>
               </>
             ) : (
               <div className="flex h-full flex-col justify-center gap-3 text-center">
                 <BadgePercent className="mx-auto size-14 text-gold" aria-hidden="true" />
-                <p className="font-heading text-xl font-bold">Items chuno te budget likho</p>
+                <p className="font-heading text-xl font-bold">ਸਮਾਨ ਚੁਣੋ ਤੇ ਬਜਟ ਲਿਖੋ</p>
                 <p className="text-sm leading-relaxed text-primary-foreground/80">
-                  Fer “Best Discount Offer Pao” dabao — tuhadi bachat ithe turant dikhegi.
+                  {'ਫਿਰ “ਸਭ ਤੋਂ ਵਧੀਆ ਛੋਟ ਪਾਓ” ਦਬਾਓ — ਤੁਹਾਡੀ ਬਚਤ ਇੱਥੇ ਤੁਰੰਤ ਦਿਖੇਗੀ।'}
                 </p>
               </div>
             )}

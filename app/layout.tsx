@@ -1,6 +1,6 @@
 import { Analytics } from '@vercel/analytics/next'
 import type { Metadata, Viewport } from 'next'
-import { Baloo_Paaji_2, Plus_Jakarta_Sans } from 'next/font/google'
+import { Baloo_Paaji_2, Noto_Sans_Gurmukhi } from 'next/font/google'
 import './globals.css'
 
 const baloo = Baloo_Paaji_2({
@@ -8,15 +8,16 @@ const baloo = Baloo_Paaji_2({
   weight: ['600', '700', '800'],
   variable: '--font-baloo',
 })
-const jakarta = Plus_Jakarta_Sans({
-  subsets: ['latin'],
-  variable: '--font-jakarta',
+const notoGurmukhi = Noto_Sans_Gurmukhi({
+  subsets: ['gurmukhi'],
+  weight: ['600', '700', '800'],
+  variable: '--font-noto-gurmukhi',
 })
 
 export const metadata: Metadata = {
-  title: 'COMBO APP — Chamkaur Sahib Same Day Delivery',
+  title: 'COMBO APP — ਚਮਕੌਰ ਸਾਹਿਬ ਵਿੱਚ ਸੇਮ ਡੇ ਡਿਲੀਵਰੀ',
   description:
-    'Kirana, Manihari, Fashion, Shoes, Kites te Mega Combos — ik click te ghar bethe. COMBO APP (ComboKart) hun Chamkaur Sahib vich Same Day Delivery naal.',
+    'ਕਿਰਾਨਾ, ਮਨਿਹਾਰੀ, ਫ਼ੈਸ਼ਨ, ਜੁੱਤੀਆਂ, ਪਤੰਗ ਤੇ ਮੈਗਾ ਕੰਬੋ — ਇੱਕ ਕਲਿੱਕ \'ਤੇ ਘਰ ਬੈਠੇ। COMBO APP (ComboKart) ਹੁਣ ਚਮਕੌਰ ਸਾਹਿਬ ਵਿੱਚ ਸੇਮ ਡੇ ਡਿਲੀਵਰੀ ਨਾਲ।',
   generator: 'v0.app',
 }
 
@@ -32,7 +33,7 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="pa-Latn" className={`${baloo.variable} ${jakarta.variable} bg-background`}>
+    <html lang="pa" className={`${baloo.variable} ${notoGurmukhi.variable} bg-background`}>
       <body className="antialiased">
         {children}
         {process.env.NODE_ENV === 'production' && <Analytics />}
