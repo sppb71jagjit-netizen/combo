@@ -4,7 +4,7 @@ import { whatsappLink } from '@/lib/combo'
 export function OrderWays() {
   return (
     <section aria-labelledby="order-ways-title" className="mx-auto max-w-6xl px-4 py-14 md:py-20">
-      <div className="flex flex-col gap-8 rounded-3xl bg-primary p-5 text-primary-foreground shadow-xl shadow-primary/20 sm:p-8 md:p-10">
+      <div className="flex flex-col gap-8 rounded-3xl bg-primary p-5 text-primary-foreground shadow-md shadow-primary/20 sm:p-8 md:p-10">
         <div className="flex flex-col gap-3">
           <p className="badge-gold w-fit rounded-full bg-gold px-3 py-1 font-heading text-sm font-extrabold text-gold-foreground">
             ਦੋ ਤਰੀਕੇ — ਇੱਕ ਵਾਅਦਾ

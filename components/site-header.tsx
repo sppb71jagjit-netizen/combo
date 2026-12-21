@@ -16,7 +16,7 @@ export function SiteHeader() {
           <Zap className="size-4 shrink-0 fill-accent text-accent" aria-hidden="true" />
         </span>
       </div>
-      <header className="sticky top-0 z-50 border-b bg-background/95 backdrop-blur">
+      <header className="sticky top-0 z-50 border-b bg-background">
         <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-3">
           <a href="#top" aria-label="COMBO APP">
             <ComboLogo />

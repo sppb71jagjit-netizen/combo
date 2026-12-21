@@ -5,8 +5,8 @@
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
-  --font-sans: var(--font-baloo), 'Baloo Paaji 2', var(--font-noto-gurmukhi), 'Noto Sans Gurmukhi', system-ui, sans-serif;
-  --font-heading: var(--font-baloo), 'Baloo Paaji 2', var(--font-noto-gurmukhi), 'Noto Sans Gurmukhi', system-ui, sans-serif;
+  --font-sans: var(--font-baloo), 'Baloo Paaji 2', system-ui, sans-serif;
+  --font-heading: var(--font-baloo), 'Baloo Paaji 2', system-ui, sans-serif;
   --color-gold: var(--gold);
   --color-gold-foreground: var(--gold-foreground);
   --color-ring: var(--ring);
@@ -66,11 +66,11 @@
   * {
     @apply border-border outline-ring/50;
   }
-  html {
-    scroll-behavior: smooth;
-  }
   body {
     @apply bg-background text-foreground font-sans;
+    overflow-x: clip;
+  }
+  main {
     overflow-x: clip;
   }
   h1,
@@ -82,28 +82,24 @@
   }
 }
 
-/* Glossy "3D/4D" depth: a solid ledge under the card plus a soft cast shadow */
+/* Glossy "3D/4D" depth: a solid ledge under the card plus a light cast shadow (kept to 2 cheap layers for mobile) */
 .depth-3d {
   box-shadow:
-    inset 0 1px 0 rgb(255 255 255 / 0.7),
-    0 6px 0 0 rgb(30 64 175 / 0.18),
-    0 22px 40px -14px rgb(30 64 175 / 0.45);
-  transition:
-    transform 0.2s ease,
-    box-shadow 0.2s ease;
+    0 5px 0 0 rgb(30 64 175 / 0.18),
+    0 12px 18px -10px rgb(30 64 175 / 0.4);
 }
-.depth-3d:hover {
-  transform: translateY(-4px);
-  box-shadow:
-    inset 0 1px 0 rgb(255 255 255 / 0.7),
-    0 10px 0 0 rgb(30 64 175 / 0.2),
-    0 30px 50px -16px rgb(30 64 175 / 0.5);
+@media (hover: hover) {
+  .depth-3d {
+    transition: transform 0.2s ease;
+  }
+  .depth-3d:hover {
+    transform: translateY(-3px);
+  }
 }
 .depth-3d-accent {
   box-shadow:
-    inset 0 1px 0 rgb(255 255 255 / 0.35),
-    0 6px 0 0 rgb(154 52 18 / 0.55),
-    0 22px 40px -14px rgb(249 115 22 / 0.55);
+    0 5px 0 0 rgb(154 52 18 / 0.55),
+    0 12px 18px -10px rgb(249 115 22 / 0.5);
 }
 
 /* Diagonal highlight that makes a surface read as glossy */
@@ -123,7 +119,6 @@
 
 .btn-3d {
   box-shadow: 0 4px 0 0 rgb(15 27 61 / 0.35);
-  transition: transform 0.15s ease, box-shadow 0.15s ease;
 }
 .btn-3d:active {
   transform: translateY(3px);
@@ -132,30 +127,6 @@
 
 .badge-gold {
   box-shadow:
-    inset 0 1px 0 rgb(255 255 255 / 0.6),
     0 3px 0 0 rgb(161 98 7 / 0.7),
-    0 8px 16px -6px rgb(15 27 61 / 0.4);
-}
-
-@keyframes float-soft {
-  0%,
-  100% {
-    transform: translateY(0);
-  }
-  50% {
-    transform: translateY(-8px);
-  }
-}
-
-.animate-float-soft {
-  animation: float-soft 4s ease-in-out infinite;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .animate-float-soft {
-    animation: none;
-  }
-  html {
-    scroll-behavior: auto;
-  }
+    0 6px 10px -6px rgb(15 27 61 / 0.4);
 }

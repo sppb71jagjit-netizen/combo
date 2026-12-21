@@ -1,17 +1,13 @@
 import { Analytics } from '@vercel/analytics/next'
 import type { Metadata, Viewport } from 'next'
-import { Baloo_Paaji_2, Noto_Sans_Gurmukhi } from 'next/font/google'
+import { Baloo_Paaji_2 } from 'next/font/google'
 import './globals.css'
 
 const baloo = Baloo_Paaji_2({
   subsets: ['latin', 'gurmukhi'],
-  weight: ['600', '700', '800'],
+  weight: ['500', '700', '800'],
   variable: '--font-baloo',
-})
-const notoGurmukhi = Noto_Sans_Gurmukhi({
-  subsets: ['gurmukhi'],
-  weight: ['600', '700', '800'],
-  variable: '--font-noto-gurmukhi',
+  display: 'swap',
 })
 
 export const metadata: Metadata = {
@@ -33,7 +29,7 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="pa" className={`${baloo.variable} ${notoGurmukhi.variable} bg-background`}>
+    <html lang="pa" className={`${baloo.variable} bg-background`}>
       <body className="antialiased">
         {children}
         {process.env.NODE_ENV === 'production' && <Analytics />}
