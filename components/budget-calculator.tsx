@@ -161,7 +161,7 @@ export function BudgetCalculator() {
 
           <div
             aria-live="polite"
-            className="flex flex-col gap-5 rounded-3xl bg-primary p-5 text-primary-foreground shadow-xl shadow-primary/20 sm:p-7 lg:col-span-2"
+            className="flex flex-col gap-5 rounded-3xl bg-primary p-5 text-primary-foreground shadow-md shadow-primary/20 sm:p-7 lg:col-span-2"
           >
             {offer ? (
               <>
