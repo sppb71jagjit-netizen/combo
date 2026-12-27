@@ -1,0 +1,328 @@
+```html
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0F172A" />
+  <title>Combo • Ludhiana 31 Dec Stay + Concert Kit</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: "Inter", system-ui, -apple-system, sans-serif;
+      background: linear-gradient(180deg, #0F172A 0%, #1E293B 45%, #F1F5F9 45%, #F8FAFC 100%);
+      min-height: 100vh;
+    }
+
+    .hotel-card {
+      background: #FFFFFF;
+      border: 1.5px solid #E2E8F0;
+      box-shadow: 0 3px 0 #1E3A8A, 0 8px 16px -8px rgba(15, 23, 42, 0.25);
+      transition: transform 0.14s ease, border-color 0.14s ease, box-shadow 0.14s ease;
+    }
+
+    .hotel-card:hover {
+      transform: translateY(-2px);
+      border-color: #2563EB;
+    }
+
+    .hotel-card:active {
+      transform: translateY(1.5px) scale(0.98);
+      box-shadow: 0 1px 0 #1E3A8A;
+    }
+  </style>
+</head>
+<body class="text-slate-900">
+  <main class="max-w-3xl mx-auto px-2.5 sm:px-4 pt-3 pb-10">
+    <!-- 1. TOP HERO BANNER: ROOM HI ROOM • BOOK YOUR COMBO -->
+    <section aria-label="Room Hi Room Book Your Combo" class="mb-4">
+      <div class="relative rounded-2xl overflow-hidden shadow-2xl border-2 border-amber-400 bg-slate-900">
+        <img
+          src="https://images.pexels.com/photos/164595/pexels-photo-164595.jpeg?auto=compress&cs=tinysrgb&w=1000"
+          alt="Room Hi Room Book Your Combo"
+          class="w-full h-48 sm:h-64 block object-cover"
+          onerror="this.onerror=null;this.src='https://placehold.co/900x520/0F172A/FACC15?text=Room+Hi+Room';"
+        />
+        <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/40 to-transparent flex flex-col items-center justify-end p-4 sm:p-6 text-center">
+          <span class="bg-amber-400 text-slate-950 font-extrabold text-[10px] sm:text-xs px-3 py-0.5 rounded-full mb-1.5 shadow">
+            31 Dec Ludhiana Special
+          </span>
+          <h1 class="text-white font-extrabold text-2xl sm:text-4xl leading-tight drop-shadow-lg">
+            Room Hi Room
+          </h1>
+          <p class="text-amber-300 font-extrabold text-sm sm:text-lg tracking-wide drop-shadow">
+            Book Your Combo
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. PRIVATE CALL BACK / MESSAGE BACK FORM (OWNER NUMBER HIDDEN) -->
+    <section aria-label="Request Call Back or Message Back" class="mb-5">
+      <form id="callbackForm" class="bg-white rounded-2xl p-3.5 sm:p-4 border-2 border-amber-400 shadow-xl">
+        <div class="flex items-center justify-between gap-2 mb-2.5">
+          <h2 class="text-sm sm:text-base font-extrabold text-slate-900">
+            📞 Call Back / Message Back पाएं
+          </h2>
+          <span class="bg-emerald-100 text-emerald-800 text-[10px] font-extrabold px-2 py-0.5 rounded-full">
+            Fast Reply
+          </span>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-12 gap-2">
+          <input
+            id="cbPhone"
+            type="tel"
+            inputmode="numeric"
+            maxlength="10"
+            placeholder="अपना 10 अंकों का मोबाइल नंबर लिखें"
+            class="sm:col-span-5 w-full px-3 py-2.5 rounded-xl bg-slate-50 border border-slate-300 font-bold text-sm text-slate-900 outline-none focus:border-blue-600"
+          />
+          <select
+            id="cbHotel"
+            class="sm:col-span-4 w-full px-3 py-2.5 rounded-xl bg-slate-50 border border-slate-300 font-bold text-sm text-slate-900 outline-none focus:border-blue-600"
+          >
+            <option value="Any Hotel (Combo)">कोई भी होटल (Combo)</option>
+          </select>
+          <button
+            type="submit"
+            class="sm:col-span-3 w-full py-2.5 px-3 rounded-xl bg-gradient-to-r from-orange-500 to-orange-600 hover:from-orange-600 hover:to-orange-700 text-white font-extrabold text-sm shadow cursor-pointer"
+          >
+            Call Back लें
+          </button>
+        </div>
+
+        <div class="mt-2 flex items-center gap-4 text-xs font-bold text-slate-600">
+          <label class="inline-flex items-center gap-1.5 cursor-pointer">
+            <input type="radio" name="cbMode" value="Call Back" checked class="accent-orange-500" />
+            <span>📞 Call Back</span>
+          </label>
+          <label class="inline-flex items-center gap-1.5 cursor-pointer">
+            <input type="radio" name="cbMode" value="Message Back" class="accent-orange-500" />
+            <span>💬 Message Back</span>
+          </label>
+        </div>
+
+        <p id="cbStatus" class="hidden mt-2.5 text-xs font-bold px-3 py-2 rounded-xl"></p>
+      </form>
+    </section>
+
+    <!-- 3. TOP 10 LUDHIANA HOTELS PHOTO-ICON GRID -->
+    <section aria-label="Top 10 Ludhiana Hotels">
+      <div class="flex items-center justify-between gap-2 mb-3 px-1">
+        <h2 class="text-base sm:text-xl font-extrabold text-white drop-shadow">
+          🏨 Ludhiana Top 10 Hotels (Direct WhatsApp)
+        </h2>
+        <span class="bg-amber-400 text-slate-950 text-[10px] sm:text-xs font-extrabold px-2.5 py-0.5 rounded-full">
+          31 Dec Special
+        </span>
+      </div>
+
+      <div id="ludhianaHotelsGrid" class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 sm:gap-3"></div>
+    </section>
+
+    <!-- 3B. CONCERT KIT: T-SHIRTS, CHASHME, CAPS & BANDS (ALAG KHANA) -->
+    <section aria-label="Concert Kit Items" class="mt-7 pt-5 border-t-2 border-slate-200">
+      <div class="flex items-center justify-between gap-2 mb-3 px-1">
+        <h2 class="text-base sm:text-xl font-extrabold text-slate-900">
+          🕶️ Concert Kit (T-Shirts, Chashme &amp; More)
+        </h2>
+        <span class="bg-blue-700 text-white text-[10px] sm:text-xs font-extrabold px-2.5 py-0.5 rounded-full">
+          Direct WhatsApp
+        </span>
+      </div>
+
+      <div id="concertKitGrid" class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 sm:gap-3"></div>
+    </section>
+
+    <!-- 4. BACK TO MAIN COMBO APP BUTTON -->
+    <footer class="mt-8 text-center">
+      <a
+        href="https://cutt.ly/2yZkafWD"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="inline-flex items-center justify-center gap-2 bg-slate-900 hover:bg-slate-800 text-amber-300 border-2 border-amber-400 font-extrabold text-sm px-6 py-3 rounded-full shadow-lg"
+      >
+        ← मुख्य पेज / बाकी सभी सेवाएँ देखें
+      </a>
+    </footer>
+
+  </main>
+
+  <script>
+    // Optional: Paste your Google Apps Script Web App URL here to receive instant Gmail alerts
+    const ALERT_WEBHOOK_URL = "";
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
+    // Helper: send a silent alert to your Gmail via Google Apps Script webhook
+    function sendGmailAlert(payload) {
+      if (!ALERT_WEBHOOK_URL) return;
+      try {
+        fetch(ALERT_WEBHOOK_URL, {
+          method: "POST",
+          mode: "no-cors",
+          keepalive: true,
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            ...payload,
+            ref: "COMBO31",
+            time: new Date().toLocaleString("en-IN", { timeZone: "Asia/Kolkata" }),
+          }),
+        });
+      } catch (err) {
+        // Do not block the customer
+      }
+    }
+
+    // Top 10 Ludhiana Hotels — Hotel The Leaf & Abiss Residency pinned at top with auto "COMBO APP Recommendation" WhatsApp message
+    const LUDHIANA_HOTELS = [
+      { name: "Hotel The Leaf (Opp. PAU Gate)", distance: "0.2 km • ₹1", wa: "917732000075", img: "https://images.pexels.com/photos/164595/pexels-photo-164595.jpeg?auto=compress&cs=tinysrgb&w=600" },
+      { name: "Abiss Residency (Near JMD Mall)", distance: "3.1 km • ₹1", wa: "918968093400", img: "https://images.pexels.com/photos/1457842/pexels-photo-1457842.jpeg?auto=compress&cs=tinysrgb&w=600" },
+      { name: "Hotel Supreme Suites (BRS Nagar)", distance: "1.9 km • ₹1", wa: "916239922588", img: "https://images.pexels.com/photos/271643/pexels-photo-271643.jpeg?auto=compress&cs=tinysrgb&w=600" },
+      { name: "Park Plaza (Ferozepur Rd)", distance: "2.1 km • ₹1", wa: "918146300323", img: "https://images.pexels.com/photos/262048/pexels-photo-262048.jpeg?auto=compress&cs=tinysrgb&w=600" },
+      { name: "Radisson Blu Hotel, Ludhiana", distance: "2.4 km • ₹1", wa: "916284192159", img: "https://images.pexels.com/photos/271618/pexels-photo-271618.jpeg?auto=compress&cs=tinysrgb&w=600" },
+      { name: "Hyatt Regency Ludhiana", distance: "2.8 km • ₹1", wa: "911614071234", img: "https://images.pexels.com/photos/271619/pexels-photo-271619.jpeg?auto=compress&cs=tinysrgb&w=600" },
+      { name: "Hotel Nagpal Regency", distance: "2.6 km • ₹1", wa: "911614341000", img: "https://images.pexels.com/photos/279746/pexels-photo-279746.jpeg?auto=compress&cs=tinysrgb&w=600" },
+      { name: "Clarks Inn Express Ludhiana", distance: "3.0 km • ₹1", wa: "917506000004", img: "https://images.pexels.com/photos/271624/pexels-photo-271624.jpeg?auto=compress&cs=tinysrgb&w=600" },
+      { name: "Nirvana Luxury Hotel", distance: "4.5 km • ₹1", wa: "911615295000", img: "https://images.pexels.com/photos/1743229/pexels-photo-1743229.jpeg?auto=compress&cs=tinysrgb&w=600" },
+      { name: "Hotel The Taksonz", distance: "3.8 km • ₹1", wa: "919872600607", img: "https://images.pexels.com/photos/271614/pexels-photo-271614.jpeg?auto=compress&cs=tinysrgb&w=600" },
+    ];
+
+    const OWNER_WA = "919478585383";
+    const ludhianaHotelsGrid = document.getElementById("ludhianaHotelsGrid");
+    ludhianaHotelsGrid.innerHTML = LUDHIANA_HOTELS.map((hotel, idx) => {
+      const isLandline = hotel.wa.startsWith("91161");
+      const targetWa = isLandline ? OWNER_WA : hotel.wa;
+      const msg = isLandline
+        ? `✨ COMBO APP Auto-Booking (${hotel.name})\nHello COMBO APP Team,\nI selected *${hotel.name}* for 31st Dec (Ludhiana). Please share availability, final rate & booking details.\n(Ref: COMBO31)`
+        : `✨ COMBO APP Recommendation\nHello ${hotel.name},\nI am contacting you via *COMBO APP* (Ref Code: COMBO31) for a room booking on 31st Dec (Ludhiana). Please share room availability, final rates & real photos.`;
+      const actionUrl = `https://wa.me/${targetWa}?text=${encodeURIComponent(msg)}`;
+      const badgeHtml = isLandline
+        ? `<span class="mt-1 inline-block text-[9px] font-bold bg-blue-100 text-blue-800 px-2 py-0.5 rounded-full">Msg / Call Back →</span>`
+        : `<span class="mt-1 inline-block text-[9px] font-bold bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded-full">Hotel WhatsApp →</span>`;
+      return `
+        <a href="${escapeHtml(actionUrl)}" data-hotel-idx="${idx}" data-is-landline="${isLandline ? "1" : "0"}" target="_blank" rel="noopener noreferrer" class="hotel-card hotel-track-link rounded-xl p-1.5 flex flex-col items-center text-center focus:outline-none">
+          <div class="w-full aspect-[4/3] rounded-lg overflow-hidden bg-slate-100 ring-1 ring-blue-100">
+            <img src="${escapeHtml(hotel.img)}" alt="${escapeHtml(hotel.name)}" loading="lazy" class="w-full h-full object-cover" />
+          </div>
+          <span class="mt-1.5 text-[10.5px] sm:text-[11.5px] font-extrabold text-[#172554] leading-tight line-clamp-2">${escapeHtml(hotel.name)}</span>
+          <span class="mt-0.5 text-[9.5px] font-bold text-orange-700 bg-orange-50 border border-orange-200 px-1.5 py-0.5 rounded-full">📍 ${escapeHtml(hotel.distance)}</span>
+          ${badgeHtml}
+        </a>
+      `;
+    }).join("");
+
+    // Concert Kit Items (T-Shirts, Chashme, Caps, Wristbands) — replace `wa` numbers with vendor numbers when ready
+    const CONCERT_KIT_ITEMS = [
+      { name: "Concert T-Shirt (Oversized)", tag: "₹1 • Combo", wa: OWNER_WA, img: "https://images.pexels.com/photos/428340/pexels-photo-428340.jpeg?auto=compress&cs=tinysrgb&w=600" },
+      { name: "Party / UV Chashme", tag: "₹1 • Combo", wa: OWNER_WA, img: "https://images.pexels.com/photos/701877/pexels-photo-701877.jpeg?auto=compress&cs=tinysrgb&w=600" },
+      { name: "Stylish Concert Caps", tag: "₹1 • Combo", wa: OWNER_WA, img: "https://images.pexels.com/photos/1124465/pexels-photo-1124465.jpeg?auto=compress&cs=tinysrgb&w=600" },
+      { name: "Glow Bands & Stickers", tag: "₹1 • Combo", wa: OWNER_WA, img: "https://images.pexels.com/photos/1763075/pexels-photo-1763075.jpeg?auto=compress&cs=tinysrgb&w=600" },
+    ];
+
+    const concertKitGrid = document.getElementById("concertKitGrid");
+    concertKitGrid.innerHTML = CONCERT_KIT_ITEMS.map((item, idx) => {
+      const msg = `✨ COMBO APP Recommendation (Concert Kit)\nHello,\nI want to order *${item.name}* for the 31st Dec Ludhiana Concert. Please share available designs, sizes & final price.\n(Ref: COMBO31)`;
+      const waUrl = `https://wa.me/${item.wa}?text=${encodeURIComponent(msg)}`;
+      return `
+        <a href="${escapeHtml(waUrl)}" data-kit-idx="${idx}" target="_blank" rel="noopener noreferrer" class="hotel-card kit-track-link rounded-xl p-1.5 flex flex-col items-center text-center focus:outline-none">
+          <div class="w-full aspect-[4/3] rounded-lg overflow-hidden bg-slate-100 ring-1 ring-blue-100">
+            <img src="${escapeHtml(item.img)}" alt="${escapeHtml(item.name)}" loading="lazy" class="w-full h-full object-cover" onerror="this.onerror=null;this.src='https://placehold.co/400x300/0F172A/FACC15?text=Concert+Kit';" />
+          </div>
+          <span class="mt-1.5 text-[10.5px] sm:text-[11.5px] font-extrabold text-[#172554] leading-tight line-clamp-2">${escapeHtml(item.name)}</span>
+          <span class="mt-0.5 text-[9.5px] font-bold text-blue-700 bg-blue-50 border border-blue-200 px-1.5 py-0.5 rounded-full">${escapeHtml(item.tag)}</span>
+          <span class="mt-1 inline-block text-[9px] font-bold bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded-full">WhatsApp →</span>
+        </a>
+      `;
+    }).join("");
+
+    // Send silent Gmail alert whenever a customer clicks any of the 7 direct hotel WhatsApp links
+    document.querySelectorAll(".hotel-track-link").forEach((link) => {
+      link.addEventListener("click", (e) => {
+        const hotel = LUDHIANA_HOTELS[Number(link.dataset.hotelIdx)];
+        if (!hotel) return;
+        const isLandline = link.dataset.isLandline === "1";
+
+        if (isLandline) {
+          // For the 3 landline hotels, scroll to the Call Back form with hotel pre-selected (hides owner number on screen)
+          e.preventDefault();
+          cbHotelSelect.value = hotel.name;
+          callbackForm.scrollIntoView({ behavior: "smooth", block: "center" });
+          cbPhone.focus();
+          return;
+        }
+
+        sendGmailAlert({
+          event: "Hotel WhatsApp Click",
+          hotel: hotel.name,
+          number: hotel.wa,
+        });
+      });
+    });
+
+    // Send silent Gmail alert whenever a customer clicks a Concert Kit item
+    document.querySelectorAll(".kit-track-link").forEach((link) => {
+      link.addEventListener("click", () => {
+        const item = CONCERT_KIT_ITEMS[Number(link.dataset.kitIdx)];
+        if (!item) return;
+        sendGmailAlert({
+          event: "Concert Kit WhatsApp Click",
+          hotel: item.name,
+          number: item.wa,
+        });
+      });
+    });
+
+    // Populate hotel dropdown in the Call Back / Message Back form
+    const cbHotelSelect = document.getElementById("cbHotel");
+    LUDHIANA_HOTELS.forEach((h) => {
+      const opt = document.createElement("option");
+      opt.value = h.name;
+      opt.textContent = h.name;
+      cbHotelSelect.appendChild(opt);
+    });
+
+    const callbackForm = document.getElementById("callbackForm");
+    const cbPhone = document.getElementById("cbPhone");
+    const cbStatus = document.getElementById("cbStatus");
+
+    callbackForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const phone = cbPhone.value.replace(/\D/g, "").slice(0, 10);
+      cbPhone.value = phone;
+
+      if (!/^[6-9]\d{9}$/.test(phone)) {
+        cbStatus.className = "mt-2.5 text-xs font-bold px-3 py-2 rounded-xl bg-red-50 text-red-700 border border-red-200";
+        cbStatus.textContent = "कृपया सही 10 अंकों का मोबाइल नंबर लिखें।";
+        cbStatus.classList.remove("hidden");
+        return;
+      }
+
+      const mode = document.querySelector('input[name="cbMode"]:checked')?.value || "Call Back";
+      const hotel = cbHotelSelect.value;
+
+      sendGmailAlert({
+        event: `Customer ${mode} Request`,
+        hotel: hotel,
+        phone: phone,
+      });
+
+      cbStatus.className = "mt-2.5 text-xs font-bold px-3 py-2 rounded-xl bg-emerald-50 text-emerald-800 border border-emerald-200";
+      cbStatus.textContent = `✅ आपका ${mode} अनुरोध (${hotel}) दर्ज हो गया है! टीम जल्द आपसे संपर्क करेगी।`;
+      cbStatus.classList.remove("hidden");
+      cbPhone.value = "";
+    });
+  </script>
+</body>
+</html>
