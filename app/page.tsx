@@ -1117,18 +1117,19 @@ export default function ComboAppPage() {
       </div>
 
       <header className="nav-panel-3d sticky top-0 z-[45] w-full">
-        <div className="max-w-6xl mx-auto px-3 py-2 flex items-center justify-between gap-2">
-          <a href="#delivery-van" className="flex items-center gap-2 font-extrabold text-lg">
-            <span className="nav-logo-3d w-9 h-9 rounded-xl flex items-center justify-center text-[#FEF08A]">⚡</span>
-            <span><span className="nav-brand-combo-3d">COMBO</span> <span className="nav-brand-app-3d">APP</span></span>
-          </a>
-          <div className="flex items-center gap-2">
-            <a href="#monthly-kirana" className="nav-btn-3d nav-btn-kirana-3d text-xs font-extrabold px-3 py-1.5 rounded-full"><span className="nav-btn-text-3d">ਕਿਰਾਨਾ ਪਰਚੀ</span></a>
-            <a href="#budget" className="nav-btn-3d nav-btn-order-3d text-xs font-extrabold px-3 py-1.5 rounded-full"><span className="nav-btn-text-3d">ਹੁਣ ਆਰਡਰ ਕਰੋ</span></a>
-          </div>
+  <div className="max-w-6xl mx-auto px-3 py-2.5 flex items-center gap-2.5">
+    <a href="#delivery-van" className="flex items-center gap-2.5 font-extrabold text-xl sm:text-2xl">
+      <span className="nav-logo-3d w-10 h-10 rounded-xl flex items-center justify-center text-[#FEF08A]">
+        <svg className="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M13 2L4 14h7l-1 8 10-12h-7l0-8z" />
+        </svg>
+      </span>
+      <span className="nav-brand-combo-3d">Combo</span>
+    </a>
+  </div>
+     
         </div>
-      </header>
-
+  </header>
       <main className="w-full overflow-x-clip">
         <section className="pt-3 pb-2 px-3 sm:px-6">
           <div className="food-express-card max-w-6xl mx-auto rounded-[24px] p-[3px]">
